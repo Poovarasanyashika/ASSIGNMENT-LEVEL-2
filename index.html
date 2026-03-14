@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CodeCraft 2026</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            padding:0;
+            background:#fff0f6;
+        }
+
+        header{
+            background:#e91e63;
+            color:white;
+            text-align:center;
+            padding:40px;
+        }
+
+        section{
+            width:90%;
+            max-width:900px;
+            margin:20px auto;
+            background:white;
+            padding:20px;
+            border-radius:12px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#e91e63;
+        }
+
+        fieldset{
+            margin-bottom:15px;
+            padding:15px;
+            border:2px solid #f06292;
+            border-radius:8px;
+        }
+
+        legend{
+            font-weight:bold;
+            color:#d81b60;
+        }
+
+        input, select, textarea{
+            width:100%;
+            padding:8px;
+            margin-top:5px;
+            margin-bottom:10px;
+            border:1px solid #f48fb1;
+            border-radius:5px;
+        }
+
+        input:focus, select:focus, textarea:focus{
+            outline:none;
+            border-color:#e91e63;
+            box-shadow:0 0 5px #f48fb1;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width:auto;
+            margin-right:5px;
+        }
+
+        .inline-group{
+            display:flex;
+            gap:20px;
+            margin-bottom:10px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:10px;
+        }
+
+        th, td{
+            border:1px solid #f8bbd0;
+            padding:10px;
+            text-align:center;
+        }
+
+        th{
+            background:#ec407a;
+            color:white;
+        }
+
+        button{
+            padding:10px 15px;
+            border:none;
+            background:#ec407a;
+            color:white;
+            cursor:pointer;
+            border-radius:6px;
+        }
+
+        button:hover{
+            background:#c2185b;
+        }
+
+        footer{
+            text-align:center;
+            background:#e91e63;
+            color:white;
+            padding:20px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CodeCraft 2026</h1>
+    <p>
+        CodeCraft 2026 is a technical workshop organized by the 
+        Department of Computer Science, Nazareth College of Arts and Science.
+    </p>
+</header>
+
+<section>
+    <h2>Event Information</h2>
+    <ul>
+        <li><strong>Date:</strong> 25 February 2026</li>
+        <li><strong>Time:</strong> 10:00 AM – 4:00 PM</li>
+        <li><strong>Venue:</strong> Nazareth College of Arts and Science</li>
+        <li><strong>Organizer:</strong> Department of Computer Science</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Registration Form</h2>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            Name:
+            <input type="text">
+
+            Email:
+            <input type="email">
+
+            Phone Number:
+            <input type="tel">
+
+            Date of Birth:
+            <input type="date">
+
+            Gender:
+            <div class="inline-group">
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Event Selection</legend>
+
+            Select Event:
+            <select>
+                <option>Frontend Development</option>
+                <option>AI Basics</option>
+                <option>Cyber Security</option>
+            </select>
+
+            Mode of Participation:
+            <div class="inline-group">
+                <label><input type="radio" name="mode"> Online</label>
+                <label><input type="radio" name="mode"> Offline</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Details</legend>
+
+            College / Company Name:
+            <input type="text">
+
+            Upload ID Proof:
+            <input type="file">
+
+            Comments:
+            <textarea rows="4"></textarea>
+
+            <label>
+                <input type="checkbox">
+                I confirm that the above details are correct.
+            </label>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</section>
+
+<section>
+    <h2>Registered Participants</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Event</th>
+            <th>Mode</th>
+        </tr>
+        <tr>
+            <td>XYZ</td>
+            <td>xyz@gmail.com</td>
+            <td>9876543210</td>
+            <td>Frontend Development</td>
+            <td>Offline</td>
+        </tr>
+    </table>
+</section>
+
+<footer>
+    <p>Contact Email: events@ncas.edu</p>
+    <p>Help Desk Number: +91 94444 12345</p>
+    <p>© 2026 Department of Computer Science, Nazareth College of Arts and Science. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
